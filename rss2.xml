@@ -6,7 +6,7 @@
     <description>Switch 2 で遊びたいゲームをどんどん積むブログ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, tamamu</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 13:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:52:00 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.tamamu.cc/icon.png</url>
@@ -14,6 +14,18 @@
       <link>https://blog.tamamu.cc/</link>
     </image>
     <atom:link href="https://blog.tamamu.cc/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>シュレディンガーズ・コール</title>
+      <link>https://blog.tamamu.cc/2026/12/06/Schrodingers-Call/</link>
+      <description>
+        <![CDATA[<p>世界が終わる時、あなたが最後に話したい人は誰ですか？<br>記憶を失った少女メアリが、謎の猫ハムレットに導かれ、世界最後の話し相手として生と死の間の人々の電話に出る物語</p>
+<iframe style="width:100%;aspect-ratio:16/9;" src="https://www.youtube.com/embed/NZafbESghTg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>]]>
+      </description>
+      <author>tamamu</author>
+      <category domain="https://blog.tamamu.cc/categories/%E3%83%8E%E3%83%99%E3%83%AB%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC/">ノベルアドベンチャー</category>
+      <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
+      <pubDate>Sun, 06 Dec 2026 15:52:00 GMT</pubDate>
+    </item>
     <item>
       <title>崩落の国</title>
       <link>https://blog.tamamu.cc/2026/12/06/Houraku-no-Kuni/</link>
