@@ -11,7 +11,23 @@
   <rights>All rights reserved 2026, tamamu</rights>
   <subtitle>blog</subtitle>
   <title>積みゲーBlog</title>
-  <updated>2026-12-06T12:45:00.000Z</updated>
+  <updated>2026-12-06T13:08:00.000Z</updated>
+  <entry>
+    <author>
+      <name>tamamu</name>
+    </author>
+    <category term="アクション" scheme="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/"/>
+    <category term="1人用" scheme="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/"/>
+    <id>https://blog.tamamu.cc/2026/12/06/Houraku-no-Kuni/</id>
+    <link href="https://blog.tamamu.cc/2026/12/06/Houraku-no-Kuni/"/>
+    <published>2026-12-06T13:08:00.000Z</published>
+    <summary>
+      <![CDATA[<p>登るのではなく、降りていくアクションゲーム<br>崩れゆく世界樹を舞台に、ひとりの兵士と「忌み子」と呼ばれる少女が地表を目指す物語</p>
+<iframe style="width:100%;aspect-ratio:16/9;" src="https://www.youtube.com/embed/1K9JOa0--bM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>]]>
+    </summary>
+    <title>崩落の国</title>
+    <updated>2026-12-06T13:08:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>tamamu</name>
