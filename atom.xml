@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>ktamamu</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <icon>https://blog.tamamu.cc/icon.png</icon>
+  <id>https://blog.tamamu.cc/</id>
+  <link href="https://blog.tamamu.cc/" rel="alternate"/>
+  <link href="https://blog.tamamu.cc/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, ktamamu</rights>
+  <subtitle>blog</subtitle>
+  <title>積みゲーBlog</title>
+  <updated>2026-12-06T12:32:58.809Z</updated>
+  <entry>
+    <author>
+      <name>ktamamu</name>
+    </author>
+    <category term="アクション" scheme="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/"/>
+    <category term="2人専用" scheme="https://blog.tamamu.cc/tags/2%E4%BA%BA%E5%B0%82%E7%94%A8/"/>
+    <category term="オンライン対応" scheme="https://blog.tamamu.cc/tags/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E5%BF%9C/"/>
+    <id>https://blog.tamamu.cc/2026/12/06/It-Takes-Two/</id>
+    <link href="https://blog.tamamu.cc/2026/12/06/It-Takes-Two/"/>
+    <published>2026-12-06T12:30:00.000Z</published>
+    <summary>
+      <![CDATA[<p>このゲームは「何を遊ぶか」より「誰と遊ぶか」が肝になる<br>離婚の危機にある夫婦、コーディとメイが主人公。2人の関係を修復するために、奇妙な世界で協力して進んでいく物語</p>]]>
+    </summary>
+    <title>It Takes Two</title>
+    <updated>2026-12-06T12:32:58.809Z</updated>
+  </entry>
+</feed>
