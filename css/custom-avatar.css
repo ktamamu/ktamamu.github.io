@@ -1,0 +1,4 @@
+/* Hide the author name shown at the top of each post */
+.post-header .author {
+  display: none;
+}
