@@ -11,7 +11,22 @@
   <rights>All rights reserved 2026, tamamu</rights>
   <subtitle>Switch 2 で遊びたいゲームをどんどん積むブログ</subtitle>
   <title>積みゲーBlog</title>
-  <updated>2026-12-10T13:23:27.000Z</updated>
+  <updated>2026-12-10T16:32:37.000Z</updated>
+  <entry>
+    <author>
+      <name>tamamu</name>
+    </author>
+    <category term="ローグライク" scheme="https://blog.tamamu.cc/categories/%E3%83%AD%E3%83%BC%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%AF/"/>
+    <category term="1人用" scheme="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/"/>
+    <id>https://blog.tamamu.cc/2026/12/10/Guidus-Zero/</id>
+    <link href="https://blog.tamamu.cc/2026/12/10/Guidus-Zero/"/>
+    <published>2026-12-10T16:32:37.000Z</published>
+    <summary>
+      <![CDATA[<p>マス目を4方向に動き回るのに、戦闘はリアルタイム。<br>大陸に突如現れた巨大な穴「傷」の最下層を目指す、グリッドアクションのローグライクRPG</p>]]>
+    </summary>
+    <title>Guidus Zero</title>
+    <updated>2026-12-10T16:32:37.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>tamamu</name>

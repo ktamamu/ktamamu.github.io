@@ -6,7 +6,7 @@
     <description>Switch 2 で遊びたいゲームをどんどん積むブログ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, tamamu</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 13:23:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:32:37 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.tamamu.cc/icon.png</url>
@@ -14,6 +14,17 @@
       <link>https://blog.tamamu.cc/</link>
     </image>
     <atom:link href="https://blog.tamamu.cc/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Guidus Zero</title>
+      <link>https://blog.tamamu.cc/2026/12/10/Guidus-Zero/</link>
+      <description>
+        <![CDATA[<p>マス目を4方向に動き回るのに、戦闘はリアルタイム。<br>大陸に突如現れた巨大な穴「傷」の最下層を目指す、グリッドアクションのローグライクRPG</p>]]>
+      </description>
+      <author>tamamu</author>
+      <category domain="https://blog.tamamu.cc/categories/%E3%83%AD%E3%83%BC%E3%82%B0%E3%83%A9%E3%82%A4%E3%82%AF/">ローグライク</category>
+      <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
+      <pubDate>Thu, 10 Dec 2026 16:32:37 GMT</pubDate>
+    </item>
     <item>
       <title>Aeruta アルタ</title>
       <link>https://blog.tamamu.cc/2026/12/10/Aeruta/</link>
