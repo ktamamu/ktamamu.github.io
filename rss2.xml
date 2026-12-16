@@ -6,7 +6,7 @@
     <description>Switch 2 で遊びたいゲームをどんどん積むブログ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, tamamu</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 11:22:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:20:06 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.tamamu.cc/icon.png</url>
@@ -14,6 +14,17 @@
       <link>https://blog.tamamu.cc/</link>
     </image>
     <atom:link href="https://blog.tamamu.cc/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Little Witch in the Woods</title>
+      <link>https://blog.tamamu.cc/2026/12/16/Little-Witch-in-the-Woods/</link>
+      <description>
+        <![CDATA[<p>森の村に派遣された見習い魔女エリーの、のんびりした日常を送る。<br>ポーションを調合して村人を助けながら、一人前の魔女を目指すスローライフRPG</p>]]>
+      </description>
+      <author>tamamu</author>
+      <category domain="https://blog.tamamu.cc/categories/%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3/">シミュレーション</category>
+      <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
+      <pubDate>Wed, 16 Dec 2026 11:20:06 GMT</pubDate>
+    </item>
     <item>
       <title>空の軌跡 the 2nd Nintendo Switch 2 Edition</title>
       <link>https://blog.tamamu.cc/2026/12/15/Sora-no-Kiseki-the-2nd/</link>
