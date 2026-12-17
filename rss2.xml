@@ -6,7 +6,7 @@
     <description>Switch 2 で遊びたいゲームをどんどん積むブログ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, tamamu</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 11:20:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:21:35 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.tamamu.cc/icon.png</url>
@@ -14,6 +14,18 @@
       <link>https://blog.tamamu.cc/</link>
     </image>
     <atom:link href="https://blog.tamamu.cc/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Flamecraft（フレイムクラフト）</title>
+      <link>https://blog.tamamu.cc/2026/12/17/Flamecraft/</link>
+      <description>
+        <![CDATA[<p>小さな職人ドラゴンたちを、町の店々に住まわせていく。<br>ドラゴンと魔法が日常にある町で評判を競う、ほのぼのターン制ストラテジー</p>]]>
+      </description>
+      <author>tamamu</author>
+      <category domain="https://blog.tamamu.cc/categories/%E3%82%B9%E3%83%88%E3%83%A9%E3%83%86%E3%82%B8%E3%83%BC/">ストラテジー</category>
+      <category domain="https://blog.tamamu.cc/tags/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E5%BF%9C/">オンライン対応</category>
+      <category domain="https://blog.tamamu.cc/tags/1%E3%80%9C5%E4%BA%BA%E7%94%A8/">1〜5人用</category>
+      <pubDate>Thu, 17 Dec 2026 11:21:35 GMT</pubDate>
+    </item>
     <item>
       <title>Little Witch in the Woods</title>
       <link>https://blog.tamamu.cc/2026/12/16/Little-Witch-in-the-Woods/</link>
