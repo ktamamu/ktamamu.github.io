@@ -8,7 +8,8 @@
     'Ratatan': { title: 'Ratatan', until: '2027-01-04' },
     'Guidus-Zero': { title: 'Guidus Zero', until: '2026-12-23' },
     'One-Turn-Kill': { title: 'One Turn Kill', until: '2027-01-07' },
-    'Queens-Domain': { title: "Queen's Domain", until: '2027-01-08' }
+    'Queens-Domain': { title: "Queen's Domain", until: '2027-01-08' },
+    'Woodo': { title: 'Woodo', until: '2027-01-12' }
   }
 
   function todayInTokyo() {
