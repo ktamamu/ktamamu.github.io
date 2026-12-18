@@ -25,7 +25,7 @@
     var parts = until.split('-')
     var badge = document.createElement('span')
     badge.className = 'sale-badge'
-    badge.textContent = '🏷️ セール中 〜' + Number(parts[1]) + '/' + Number(parts[2])
+    badge.textContent = 'セール中 〜' + Number(parts[1]) + '/' + Number(parts[2])
     badge.style.cssText = [
       'display:inline-block',
       'vertical-align:middle',
