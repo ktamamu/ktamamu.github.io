@@ -50,7 +50,10 @@
       if (today > until) return
 
       // Index / archive / tag pages: title links to the post.
-      var links = document.querySelectorAll('a[href*="/' + slug + '/"]')
+      // On article pages, skip title links so prev/next navigation
+      // does not get a badge; the article title heading is handled below.
+      var isArticlePage = /^\/\d{4}\/\d{2}\/\d{2}\//.test(window.location.pathname)
+      var links = isArticlePage ? [] : document.querySelectorAll('a[href*="/' + slug + '/"]')
       links.forEach(function (link) {
         var text = link.textContent.trim()
         if (!text) return
