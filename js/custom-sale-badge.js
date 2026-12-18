@@ -60,7 +60,7 @@
 
       // Article page: the post title heading.
       if (window.location.pathname.indexOf('/' + slug + '/') !== -1) {
-        var headings = document.querySelectorAll('h1, h2, .post-title, .article-title, .title')
+        var headings = document.querySelectorAll('h1, h2, .post-title, .cover-post-title, .article-title, .title')
         headings.forEach(function (heading) {
           if (heading.textContent.trim() !== sale.title) return
           if (heading.querySelector('.sale-badge')) return
