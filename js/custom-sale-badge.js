@@ -5,10 +5,10 @@
 // after that date, so no cleanup commit is needed when a sale ends.
 (function () {
   var SALES = {
-    'Ratatan': '2027-01-04',
-    'Guidus-Zero': '2026-12-23',
-    'One-Turn-Kill': '2027-01-07',
-    'Queens-Domain': '2027-01-08'
+    'Ratatan': { title: 'Ratatan', until: '2027-01-04' },
+    'Guidus-Zero': { title: 'Guidus Zero', until: '2026-12-23' },
+    'One-Turn-Kill': { title: 'One Turn Kill', until: '2027-01-07' },
+    'Queens-Domain': { title: "Queen's Domain", until: '2027-01-08' }
   }
 
   function todayInTokyo() {
@@ -44,22 +44,25 @@
   function addBadges() {
     var today = todayInTokyo()
     Object.keys(SALES).forEach(function (slug) {
-      var until = SALES[slug]
+      var sale = SALES[slug]
+      var until = sale.until
       if (today > until) return
 
       // Index / archive / tag pages: title links to the post.
       var links = document.querySelectorAll('a[href*="/' + slug + '/"]')
       links.forEach(function (link) {
-        if (!link.textContent.trim()) return
+        var text = link.textContent.trim()
+        if (!text) return
+        if (text.indexOf('続きを読む') !== -1) return
         if (link.querySelector('.sale-badge')) return
         link.appendChild(makeBadge(until))
       })
 
       // Article page: the post title heading.
       if (window.location.pathname.indexOf('/' + slug + '/') !== -1) {
-        var headings = document.querySelectorAll('h1, .post-title, .article-title')
+        var headings = document.querySelectorAll('h1, h2, .post-title, .article-title, .title')
         headings.forEach(function (heading) {
-          if (!heading.textContent.trim()) return
+          if (heading.textContent.trim() !== sale.title) return
           if (heading.querySelector('.sale-badge')) return
           heading.appendChild(makeBadge(until))
         })
