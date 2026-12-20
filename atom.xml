@@ -11,7 +11,23 @@
   <rights>All rights reserved 2026, tamamu</rights>
   <subtitle>Switch 2 で遊びたいゲームをどんどん積むブログ</subtitle>
   <title>積みゲーBlog</title>
-  <updated>2026-12-17T11:21:35.000Z</updated>
+  <updated>2026-12-20T00:20:00.000Z</updated>
+  <entry>
+    <author>
+      <name>tamamu</name>
+    </author>
+    <category term="アドベンチャー" scheme="https://blog.tamamu.cc/categories/%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC/"/>
+    <category term="1人用" scheme="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/"/>
+    <category term="パズル" scheme="https://blog.tamamu.cc/tags/%E3%83%91%E3%82%BA%E3%83%AB/"/>
+    <id>https://blog.tamamu.cc/2026/12/20/Planet-of-Lana/</id>
+    <link href="https://blog.tamamu.cc/2026/12/20/Planet-of-Lana/"/>
+    <published>2026-12-20T00:20:00.000Z</published>
+    <summary>
+      <![CDATA[<p>手描きの惑星を、相棒と進むシネマティック・パズルアドベンチャー。<br>主人公ラナと動物の相棒ムイが、姉を救うため機械の群れに立ち向かう旅</p>]]>
+    </summary>
+    <title>Planet of Lana</title>
+    <updated>2026-12-20T00:20:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>tamamu</name>
@@ -299,21 +315,5 @@
     </summary>
     <title>トロイメライの月あかり</title>
     <updated>2026-12-06T12:45:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>tamamu</name>
-    </author>
-    <category term="アクション" scheme="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/"/>
-    <category term="オンライン対応" scheme="https://blog.tamamu.cc/tags/%E3%82%AA%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%B3%E5%AF%BE%E5%BF%9C/"/>
-    <category term="2人専用" scheme="https://blog.tamamu.cc/tags/2%E4%BA%BA%E5%B0%82%E7%94%A8/"/>
-    <id>https://blog.tamamu.cc/2026/12/06/It-Takes-Two/</id>
-    <link href="https://blog.tamamu.cc/2026/12/06/It-Takes-Two/"/>
-    <published>2026-12-06T12:30:00.000Z</published>
-    <summary>
-      <![CDATA[<p>このゲームは「何を遊ぶか」より「誰と遊ぶか」が肝になる<br>離婚の危機にある夫婦、コーディとメイが主人公。2人の関係を修復するために、奇妙な世界で協力して進んでいく物語</p>]]>
-    </summary>
-    <title>It Takes Two</title>
-    <updated>2026-12-06T12:30:00.000Z</updated>
   </entry>
 </feed>
