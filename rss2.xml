@@ -6,7 +6,7 @@
     <description>Switch 2 で遊びたいゲームをどんどん積むブログ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, tamamu</copyright>
-    <lastBuildDate>Sun, 20 Dec 2026 00:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:26:00 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.tamamu.cc/icon.png</url>
@@ -14,6 +14,18 @@
       <link>https://blog.tamamu.cc/</link>
     </image>
     <atom:link href="https://blog.tamamu.cc/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lanaの惑星 II</title>
+      <link>https://blog.tamamu.cc/2026/12/21/Planet-of-Lana-II/</link>
+      <description>
+        <![CDATA[<p>手描きの惑星を、相棒と進むシネマティック・パズルアドベンチャーの続編。<br>機械が現れた後の世界で、成長したラナと相棒ムイが故郷の真実を追う旅</p>]]>
+      </description>
+      <author>tamamu</author>
+      <category domain="https://blog.tamamu.cc/categories/%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC/">アドベンチャー</category>
+      <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
+      <category domain="https://blog.tamamu.cc/tags/%E3%83%91%E3%82%BA%E3%83%AB/">パズル</category>
+      <pubDate>Mon, 21 Dec 2026 00:26:00 GMT</pubDate>
+    </item>
     <item>
       <title>Planet of Lana</title>
       <link>https://blog.tamamu.cc/2026/12/20/Planet-of-Lana/</link>
@@ -226,17 +238,6 @@
       <category domain="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/">アクション</category>
       <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
       <pubDate>Sun, 06 Dec 2026 13:08:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>トロイメライの月あかり</title>
-      <link>https://blog.tamamu.cc/2026/12/06/Toroimerai-no-Tsukiakari/</link>
-      <description>
-        <![CDATA[<p>おばけから逃げるしかできない少年と、代わりに戦ってくれるぬいぐるみたち<br>眠れない夜を逃げ切る、追いかけっこアクション</p>]]>
-      </description>
-      <author>tamamu</author>
-      <category domain="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/">アクション</category>
-      <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
-      <pubDate>Sun, 06 Dec 2026 12:45:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

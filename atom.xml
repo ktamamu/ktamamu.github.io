@@ -11,7 +11,23 @@
   <rights>All rights reserved 2026, tamamu</rights>
   <subtitle>Switch 2 で遊びたいゲームをどんどん積むブログ</subtitle>
   <title>積みゲーBlog</title>
-  <updated>2026-12-20T00:20:00.000Z</updated>
+  <updated>2026-12-21T00:26:00.000Z</updated>
+  <entry>
+    <author>
+      <name>tamamu</name>
+    </author>
+    <category term="アドベンチャー" scheme="https://blog.tamamu.cc/categories/%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC/"/>
+    <category term="1人用" scheme="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/"/>
+    <category term="パズル" scheme="https://blog.tamamu.cc/tags/%E3%83%91%E3%82%BA%E3%83%AB/"/>
+    <id>https://blog.tamamu.cc/2026/12/21/Planet-of-Lana-II/</id>
+    <link href="https://blog.tamamu.cc/2026/12/21/Planet-of-Lana-II/"/>
+    <published>2026-12-21T00:26:00.000Z</published>
+    <summary>
+      <![CDATA[<p>手描きの惑星を、相棒と進むシネマティック・パズルアドベンチャーの続編。<br>機械が現れた後の世界で、成長したラナと相棒ムイが故郷の真実を追う旅</p>]]>
+    </summary>
+    <title>Lanaの惑星 II</title>
+    <updated>2026-12-21T00:26:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>tamamu</name>
@@ -300,20 +316,5 @@
     </summary>
     <title>崩落の国</title>
     <updated>2026-12-06T13:08:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>tamamu</name>
-    </author>
-    <category term="アクション" scheme="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/"/>
-    <category term="1人用" scheme="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/"/>
-    <id>https://blog.tamamu.cc/2026/12/06/Toroimerai-no-Tsukiakari/</id>
-    <link href="https://blog.tamamu.cc/2026/12/06/Toroimerai-no-Tsukiakari/"/>
-    <published>2026-12-06T12:45:00.000Z</published>
-    <summary>
-      <![CDATA[<p>おばけから逃げるしかできない少年と、代わりに戦ってくれるぬいぐるみたち<br>眠れない夜を逃げ切る、追いかけっこアクション</p>]]>
-    </summary>
-    <title>トロイメライの月あかり</title>
-    <updated>2026-12-06T12:45:00.000Z</updated>
   </entry>
 </feed>
