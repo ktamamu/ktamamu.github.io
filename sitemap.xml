@@ -83,13 +83,6 @@
   </url>
   
   <url>
-    <loc>https://blog.tamamu.cc/2026/12/07/One-Turn-Kill/</loc>
-    
-    <lastmod>2026-12-07</lastmod>
-    
-  </url>
-  
-  <url>
     <loc>https://blog.tamamu.cc/2026/12/21/Planet-of-Lana-II/</loc>
     
     <lastmod>2026-12-21</lastmod>
@@ -166,6 +159,13 @@
     
   </url>
   
+  <url>
+    <loc>https://blog.tamamu.cc/2026/12/07/One-Turn-Kill/</loc>
+    
+    <lastmod>2026-12-07</lastmod>
+    
+  </url>
+  
   
   <url>
     <loc>https://blog.tamamu.cc/tags/1%E3%80%9C2%E4%BA%BA%E7%94%A8/</loc>
@@ -229,11 +229,6 @@
   </url>
   
   <url>
-    <loc>https://blog.tamamu.cc/categories/%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/</loc>
-    <lastmod>2026-12-23</lastmod>
-  </url>
-  
-  <url>
     <loc>https://blog.tamamu.cc/categories/%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
@@ -250,6 +245,11 @@
   
   <url>
     <loc>https://blog.tamamu.cc/categories/RPG/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://blog.tamamu.cc/categories/%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/</loc>
     <lastmod>2026-12-23</lastmod>
   </url>
   
