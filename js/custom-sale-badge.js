@@ -13,6 +13,7 @@
     'Flamecraft': { title: 'Flamecraft（フレイムクラフト）', until: '2027-01-17' },
     'Pocket-Mirror-GoldenerTraum': { title: 'ポケットミラー～黄金の夢', until: '2027-01-10' },
     'Schrodingers-Call': { title: 'シュレディンガーズ・コール', until: '2027-01-08' },
+    'Sora-no-Kiseki-the-1st': { title: '空の軌跡 the 1st', until: '2027-01-08' },
     'Sora-no-Kiseki-the-2nd': { title: '空の軌跡 the 2nd Nintendo Switch 2 Edition', until: '2027-01-08' }
   }
 
