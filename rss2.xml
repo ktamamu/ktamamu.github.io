@@ -6,7 +6,7 @@
     <description>Switch 2 で遊びたいゲームをどんどん積むブログ</description>
     <language>ja</language>
     <copyright>All rights reserved 2026, tamamu</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 00:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:33:45 GMT</lastBuildDate>
     <generator>Hexo</generator>
     <image>
       <url>https://blog.tamamu.cc/icon.png</url>
@@ -14,6 +14,17 @@
       <link>https://blog.tamamu.cc/</link>
     </image>
     <atom:link href="https://blog.tamamu.cc/rss2.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>空の軌跡 the 1st</title>
+      <link>https://blog.tamamu.cc/2026/12/23/Sora-no-Kiseki-the-1st/</link>
+      <description>
+        <![CDATA[<p>軌跡シリーズの第1作が、3Dでフルリメイクされた。<br>見習い遊撃士エステルとヨシュアが、リベール王国を旅するストーリーRPG。</p>]]>
+      </description>
+      <author>tamamu</author>
+      <category domain="https://blog.tamamu.cc/categories/RPG/">RPG</category>
+      <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
+      <pubDate>Wed, 23 Dec 2026 15:33:45 GMT</pubDate>
+    </item>
     <item>
       <title>Lanaの惑星 II</title>
       <link>https://blog.tamamu.cc/2026/12/21/Planet-of-Lana-II/</link>
@@ -227,17 +238,6 @@
       <category domain="https://blog.tamamu.cc/categories/%E3%83%8E%E3%83%99%E3%83%AB%E3%82%A2%E3%83%89%E3%83%99%E3%83%B3%E3%83%81%E3%83%A3%E3%83%BC/">ノベルアドベンチャー</category>
       <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
       <pubDate>Sun, 06 Dec 2026 15:52:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>崩落の国</title>
-      <link>https://blog.tamamu.cc/2026/12/06/Houraku-no-Kuni/</link>
-      <description>
-        <![CDATA[<p>登るのではなく、降りていくアクションゲーム<br>崩れゆく世界樹を舞台に、ひとりの兵士と「忌み子」と呼ばれる少女が地表を目指す物語</p>]]>
-      </description>
-      <author>tamamu</author>
-      <category domain="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/">アクション</category>
-      <category domain="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/">1人用</category>
-      <pubDate>Sun, 06 Dec 2026 13:08:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

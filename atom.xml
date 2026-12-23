@@ -11,7 +11,22 @@
   <rights>All rights reserved 2026, tamamu</rights>
   <subtitle>Switch 2 で遊びたいゲームをどんどん積むブログ</subtitle>
   <title>積みゲーBlog</title>
-  <updated>2026-12-21T00:26:00.000Z</updated>
+  <updated>2026-12-23T15:33:45.000Z</updated>
+  <entry>
+    <author>
+      <name>tamamu</name>
+    </author>
+    <category term="RPG" scheme="https://blog.tamamu.cc/categories/RPG/"/>
+    <category term="1人用" scheme="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/"/>
+    <id>https://blog.tamamu.cc/2026/12/23/Sora-no-Kiseki-the-1st/</id>
+    <link href="https://blog.tamamu.cc/2026/12/23/Sora-no-Kiseki-the-1st/"/>
+    <published>2026-12-23T15:33:45.000Z</published>
+    <summary>
+      <![CDATA[<p>軌跡シリーズの第1作が、3Dでフルリメイクされた。<br>見習い遊撃士エステルとヨシュアが、リベール王国を旅するストーリーRPG。</p>]]>
+    </summary>
+    <title>空の軌跡 the 1st</title>
+    <updated>2026-12-23T15:33:45.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>tamamu</name>
@@ -301,20 +316,5 @@
     </summary>
     <title>シュレディンガーズ・コール</title>
     <updated>2026-12-06T15:52:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>tamamu</name>
-    </author>
-    <category term="アクション" scheme="https://blog.tamamu.cc/categories/%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3/"/>
-    <category term="1人用" scheme="https://blog.tamamu.cc/tags/1%E4%BA%BA%E7%94%A8/"/>
-    <id>https://blog.tamamu.cc/2026/12/06/Houraku-no-Kuni/</id>
-    <link href="https://blog.tamamu.cc/2026/12/06/Houraku-no-Kuni/"/>
-    <published>2026-12-06T13:08:00.000Z</published>
-    <summary>
-      <![CDATA[<p>登るのではなく、降りていくアクションゲーム<br>崩れゆく世界樹を舞台に、ひとりの兵士と「忌み子」と呼ばれる少女が地表を目指す物語</p>]]>
-    </summary>
-    <title>崩落の国</title>
-    <updated>2026-12-06T13:08:00.000Z</updated>
   </entry>
 </feed>
