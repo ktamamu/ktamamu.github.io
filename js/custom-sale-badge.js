@@ -6,10 +6,14 @@
 (function () {
   var SALES = {
     'Ratatan': { title: 'Ratatan', until: '2027-01-04' },
-    'Guidus-Zero': { title: 'Guidus Zero', until: '2026-12-23' },
     'One-Turn-Kill': { title: 'One Turn Kill', until: '2027-01-07' },
     'Queens-Domain': { title: "Queen's Domain", until: '2027-01-08' },
-    'Woodo': { title: 'Woodo', until: '2027-01-12' }
+    'Woodo': { title: 'Woodo', until: '2027-01-12' },
+    'Absolum': { title: 'Absolum', until: '2027-01-08' },
+    'Flamecraft': { title: 'Flamecraft（フレイムクラフト）', until: '2027-01-17' },
+    'Pocket-Mirror-GoldenerTraum': { title: 'ポケットミラー～黄金の夢', until: '2027-01-10' },
+    'Schrodingers-Call': { title: 'シュレディンガーズ・コール', until: '2027-01-08' },
+    'Sora-no-Kiseki-the-2nd': { title: '空の軌跡 the 2nd Nintendo Switch 2 Edition', until: '2027-01-08' }
   }
 
   function todayInTokyo() {
