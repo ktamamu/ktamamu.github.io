@@ -14,7 +14,8 @@
     'Pocket-Mirror-GoldenerTraum': { title: 'ポケットミラー～黄金の夢', until: '2027-01-10' },
     'Schrodingers-Call': { title: 'シュレディンガーズ・コール', until: '2027-01-08' },
     'Sora-no-Kiseki-the-1st': { title: '空の軌跡 the 1st', until: '2027-01-08' },
-    'Sora-no-Kiseki-the-2nd': { title: '空の軌跡 the 2nd', until: '2027-01-08' }
+    'Sora-no-Kiseki-the-2nd': { title: '空の軌跡 the 2nd', until: '2027-01-08' },
+    'Paranormasight-FILE38': { title: 'パラノマサイト FILE38 伊勢人魚物語', until: '2027-01-11' }
   }
 
   function todayInTokyo() {
